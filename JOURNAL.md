@@ -3,7 +3,7 @@ title: "Ducky"
 github: "https://github.com/Romanhery/Ducky"
 description: "I am building a rubber ducky that sits on your desk and catches your ideas, notes, or whatever your yapping about. You can connect it to a note app such as notion and obsidian and it will put everything you have to say there."
 created_at: "2026-10-21"
-total_time: "6h 33m"
+total_time: "7h 3m"
 ---
 
 # October 22, 2026
@@ -122,3 +122,12 @@ This is my hardware project Ducky
 ![](https://fabricate.hackclub-assets.com/23b71dcb832a0a2520a597bd20438c475122684bbcb8eec5bef796a3e22716ce/image-png/Screenshot%202026-10-27%20at%207.35.27%E2%80%AFAM.png)
 
 **Total time spent: 19m**
+
+# November 28, 2026: What I fixed
+<!-- fabricate:entry 4115 -->
+
+I brought it back to tier 5 and realized I cant budget for a soldering iron so I removed it. Now I am going to resubmit and also I made the jlcpb cheaper.
+
+![](https://fabricate.hackclub-assets.com/373cfaeacec4bb2f20f5a2a1f27a30a9a643c5b5d696ce06bea4803550f250d6/image-png/Screenshot%202026-11-28%20at%2011.20.08%E2%80%AFAM.png)
+
+**Total time spent: 30m**
